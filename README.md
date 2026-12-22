@@ -157,6 +157,9 @@ signed in to Windows at the time.
 BasicDNC is free to use with **one machine and one transfer at a time**, with no
 time limit. A licence removes both limits. It is a one-off purchase for one PC.
 
+**A licence works only on the PC it was issued for.** It cannot be moved to
+another PC, so buy it from the PC that will run BasicDNC.
+
 ![The licence section of the About window](images/licence.png)
 
 1. **On the PC that needs the licence**, choose **Help > About BasicDNC**.
@@ -195,9 +198,14 @@ control, and the exact message shown.
 
 ## 10. Backup, updating and removing
 
-**Back up:** copy the folder `%LOCALAPPDATA%\BasicDNC`. It holds your machines,
-transfer log and licence. To copy one machine to another PC, use **File > Export
-selected machine**, then **File > Import machine profile** on the other PC.
+**Back up:** copy the folder `%LOCALAPPDATA%\BasicDNC`. It holds your machine
+settings, transfer log and licence. The licence in the backup works only on the
+same PC.
+
+**Copy a CNC machine's settings to another PC:** use **File > Export selected
+machine**, then **File > Import machine profile** on the other PC. This does not
+copy the licence. The other PC runs the free version unless it has its own
+licence.
 
 **Update:** close BasicDNC and run the new installer. Your machines, log and
 licence are kept.
